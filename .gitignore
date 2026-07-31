@@ -1,0 +1,44 @@
+# --- Personal data — never commit these ---
+# Your actual notes are private (and likely copyright-adjacent course
+# material) — this repo should be runnable by anyone, populated with
+# THEIR notes, not ship with yours.
+notes/*
+!notes/.gitkeep
+
+# The vector index is built FROM your notes and regeneratable via
+# build_index.py — no reason to commit a large binary derived from
+# private content.
+chroma_db/
+bm25_corpus.json
+index_manifest.json
+
+# Conversation history and feedback votes are personal usage data.
+chat_sessions/
+feedback.jsonl
+
+# --- Secrets — never commit these ---
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# --- Python ---
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# --- OS/editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Local overrides (if you ever add one) ---
+config.local.yaml

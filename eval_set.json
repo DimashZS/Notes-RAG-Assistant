@@ -1,0 +1,138 @@
+[
+  {
+    "question": "What tennis racket am I leaning toward and why?",
+    "expected_source": "tennis-racket-research.txt"
+  },
+  {
+    "question": "What did I write about LR(0) items and closure?",
+    "expected_source": "compiler-theory.txt"
+  },
+  {
+    "question": "What's my plan for gaining muscle mass?",
+    "expected_source": "fitness-plan.txt"
+  },
+  {
+    "question": "Why did I choose dorm extension over off-campus housing?",
+    "expected_source": "dorm-vs-offcampus-costs.txt"
+  },
+  {
+    "question": "What's phase 2 of my AI/ML roadmap?",
+    "expected_source": "ai-ml-roadmap.txt"
+  },
+  {
+    "question": "What is a synthesized attribute in an attribute grammar?",
+    "expected_source": "compiler-theory.txt"
+  },
+  {
+    "question": "How much does the Yonex VCORE 98 weigh unstrung?",
+    "expected_source": "tennis-racket-research.txt"
+  },
+  {
+    "question": "Why is swimming scheduled carefully around calisthenics days?",
+    "expected_source": "swimming-routine.txt"
+  },
+  {
+    "question": "Why should freelance work stay tied to Kazakhstan instead of China?",
+    "expected_source": "freelance-platforms-kazakhstan.txt"
+  },
+  {
+    "question": "Why don't old HSK practice materials match the new format?",
+    "expected_source": "hsk-3.0-format-notes.txt"
+  },
+  {
+    "question": "What are FIRST and FOLLOW sets used for?",
+    "expected_source": "ll1-parsing.txt"
+  },
+  {
+    "question": "What's the difference between a DFA and an NFA?",
+    "expected_source": "dfa-nfa-automata.txt"
+  },
+  {
+    "question": "What's the epsilon production edge case for direct phrases?",
+    "expected_source": "attribute-grammars-deep-dive.txt"
+  },
+  {
+    "question": "How does subset construction convert an NFA into a DFA?",
+    "expected_source": "dfa-nfa-automata.txt"
+  },
+  {
+    "question": "How do cache hierarchies affect real-world code performance?",
+    "expected_source": "computer-architecture-basics.txt"
+  },
+  {
+    "question": "What data structures should I know cold for coding interviews?",
+    "expected_source": "python-interview-prep.txt"
+  },
+  {
+    "question": "What's my study plan for linear algebra?",
+    "expected_source": "linear-algebra-study-plan.txt"
+  },
+  {
+    "question": "What's my study plan for probability and statistics?",
+    "expected_source": "probability-statistics-study-plan.txt"
+  },
+  {
+    "question": "What ML algorithms am I implementing from scratch before using libraries?",
+    "expected_source": "ml-algorithms-from-scratch.txt"
+  },
+  {
+    "question": "What portfolio project ideas do I have besides the RAG assistant?",
+    "expected_source": "portfolio-project-ideas.txt"
+  },
+  {
+    "question": "How do Claude Code, Kimi, and DeepSeek compare for my workflow?",
+    "expected_source": "ai-tools-comparison.txt"
+  },
+  {
+    "question": "What's my weak point in Chinese listening comprehension?",
+    "expected_source": "hsk4-listening-practice.txt"
+  },
+  {
+    "question": "What changed in the HSK 3.0 format compared to the old system?",
+    "expected_source": "hsk-3.0-format-notes.txt"
+  },
+  {
+    "question": "Why did gym proximity matter for my dorm extension decision?",
+    "expected_source": "campus-facilities-notes.txt"
+  },
+  {
+    "question": "What grip do I use for groundstrokes and why?",
+    "expected_source": "tennis-technique-notes.txt"
+  },
+  {
+    "question": "What's my tennis strategy against a bigger hitter?",
+    "expected_source": "tennis-match-strategy.txt"
+  },
+  {
+    "question": "What string tension am I considering for my racket?",
+    "expected_source": "string-tension-research.txt"
+  },
+  {
+    "question": "Why is swimming not my primary hypertrophy driver?",
+    "expected_source": "swimming-routine.txt"
+  },
+  {
+    "question": "How am I tracking protein intake?",
+    "expected_source": "protein-calorie-tracking.txt"
+  },
+  {
+    "question": "What's my next milestone in pull-up progression?",
+    "expected_source": "pullup-progression-log.txt"
+  },
+  {
+    "question": "What still needs research about freelance tax obligations?",
+    "expected_source": "freelance-platforms-kazakhstan.txt"
+  },
+  {
+    "question": "Why would unauthorized local work risk my student visa?",
+    "expected_source": "work-visa-legal-constraints.txt"
+  },
+  {
+    "question": "Why is calculus my favorite math subject?",
+    "expected_source": "calculus-favorite-topics.txt"
+  },
+  {
+    "question": "How do calculus, linear algebra, and probability fit together for ML?",
+    "expected_source": "math-foundations-for-ml.txt"
+  }
+]

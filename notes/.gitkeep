@@ -1,0 +1,6 @@
+Put your own notes here (.md, .txt, .rtf, .pdf) — or use the "Add source" panel in the web UI (streamlit run app.py) to upload files or write notes directly, no manual copying needed.
+
+This directory is intentionally empty in the repo. Your actual notes are personal (and often copyright-adjacent course material), so they're excluded via .gitignore — only this placeholder file is tracked, to keep the folder itself present for a fresh clone.
+
+After adding notes, run:
+    python build_index.py --full

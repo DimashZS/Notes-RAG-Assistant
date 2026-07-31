@@ -1,0 +1,47 @@
+# Single source of truth for the constants that used to be scattered
+# across chunker.py, query.py, rerank.py, build_index.py, and chat.py.
+# Edit values here instead of hunting through multiple files.
+#
+# If this file is missing or a key is absent, config.py falls back to
+# these same defaults hardcoded in Python, so nothing breaks if you
+# delete this file or forget a key when editing it.
+
+chunking:
+  target_words: 350       # target chunk size before splitting
+  overlap_words: 50       # words of overlap between consecutive chunks
+  min_chunk_words: 5      # chunks smaller than this are dropped as artifacts (see chunker.py)
+
+embedding:
+  model_name: "all-MiniLM-L6-v2"
+
+retrieval:
+  candidate_k: 20         # how many candidates dense retrieval pulls before re-ranking
+  default_top_k: 5        # fixed-k fallback count (used by evaluate.py's fixed-k modes)
+
+rerank:
+  model_name: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  threshold: 0.0          # query-dependent-k: minimum rerank score to keep a candidate
+  min_k: 1                # always keep at least this many, even if none clear the threshold
+  max_k: 10                # hard cap even if many candidates clear the threshold
+
+generation:
+  # Verify against docs.claude.com/en/docs/about-claude/models before
+  # relying on this — model identifiers change and this one may be stale.
+  model_name: "claude-sonnet-5"
+
+index:
+  collection_name: "notes_collection"
+  batch_size: 256
+
+chat:
+  max_history_turns: 6    # how many prior (question, answer) pairs stay in the prompt
+
+pricing:
+  # USD per million tokens for the generation model above. Verified
+  # against Anthropic's pricing across multiple sources as of Jul 29,
+  # 2026: Claude Sonnet 5 intro pricing is $2/$10 through Aug 31, 2026,
+  # then steps up to standard $3/$15 on Sep 1, 2026. UPDATE THESE
+  # VALUES after that date, or whenever you change generation.model_name
+  # to a different model — this is an estimate, not a bill.
+  input_per_million: 2.00
+  output_per_million: 10.00
